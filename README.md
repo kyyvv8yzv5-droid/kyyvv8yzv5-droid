@@ -8,6 +8,8 @@ I am enrolled in Purdue University Global's Bachelor of Science in Applied Compu
 
 ## Selected projects
 
+- **[Property3D](https://github.com/kyyvv8yzv5-droid/engineering-portfolio/tree/main/projects/property3d)** combines blueprint photos, building footprints, and LiDAR in an interactive 3D house-modeling prototype.
+
 - **[SLEEP](https://kyyvv8yzv5-droid.github.io/engineering-portfolio/sleep.html)** explores explainable AI and risk-supervised, paper-only trading research.
 - **[AuthenticityAI](https://kyyvv8yzv5-droid.github.io/engineering-portfolio/authenticityai.html)** brings together computer vision, forensic evidence, dataset governance, and model evaluation for media authenticity research.
 - **[Picker](https://kyyvv8yzv5-droid.github.io/engineering-portfolio/picker.html)** is a Python structured-vision SDK with recording analysis and a SwiftUI OCR prototype.
